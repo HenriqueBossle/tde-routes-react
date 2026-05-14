@@ -1,6 +1,6 @@
 # React + Vite
 
-Atividade de aulas sobre routes no react
+Atividade de aula sobre routes no react
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
