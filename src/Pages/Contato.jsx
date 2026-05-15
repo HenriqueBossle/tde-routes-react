@@ -17,6 +17,10 @@ function Contato(){
         setPerson([
             ...person, formData
         ])
+
+        setFormData({
+        name: "", email: ""
+        })
    
     }
 
