@@ -1,0 +1,23 @@
+.navbar{
+    background-color: #1e293b;
+    padding: 20px;
+}
+
+.navbar__inner{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.navbar__inner a{
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.navbar__inner a:hover{
+    color: #38bdf8;
+}

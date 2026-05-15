@@ -1,12 +1,19 @@
 import Navbar from "../Components/Navbar"
+import "./Sobre.css" // <-- IMPORTAÇÃO DO CSS AQUI
 
 function Sobre(){
     return(
         <>
-                 <Navbar/>
-            <h1>
-                hello wokrld aqui é o sobre
-            </h1>
+            <Navbar/>
+            {/* Div container adicionada aqui */}
+            <div className="sobre-container">
+                <h1>
+                    Sobre o projeto
+                </h1>
+                <p>
+                    Feito com React para estudar routes. {/* Corrigido o typo "Reacr" para "React" */}
+                </p>
+            </div>
         </>
     )
 }
