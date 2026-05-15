@@ -2,15 +2,13 @@ import { Link } from "react-router-dom"
 
 function Navbar(){
     return(
-        <>
-        <header>
-            <nav>
-                <Link to="/" >INicio</Link>
-                <Link to="/contato" >Contato</Link>
-                <Link to="/sobre" >Sobre</Link>
+        <header className="navbar">
+            <nav className="navbar__inner">
+                <Link to="/">Início</Link>
+                <Link to="/contato">Contato</Link>
+                <Link to="/sobre">Sobre</Link>
             </nav>
         </header>
-        </>
     )
 }
 
